@@ -1,0 +1,1 @@
+[1.How to run](https://github.com/CalosChen/RenameReplace/wiki/How-to-run.)
